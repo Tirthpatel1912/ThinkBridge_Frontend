@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Invoice Management</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Invoice Management</h1>
+    </header>
+
+    <main>
+      <section class="invoice-section">
+        <h2>All Invoices</h2>
+        <table id="invoiceTable">
+          <thead>
+            <tr>
+              <th>Invoice ID</th>
+              <th>Customer Name</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Filled dynamically -->
+          </tbody>
+        </table>
+      </section>
+
+      <section class="details-section" id="detailsSection">
+        <h2>Invoice Details</h2>
+        <div id="detailsContent">
+          <p>Select an invoice to see details</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
